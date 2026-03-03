@@ -1,0 +1,20 @@
+git init – Initialize a Git repository (if shown)
+git status – Show working directory and staging area status
+git log – (Often used) view commit history
+git init – Initialize a Git repository (if shown)
+git status – Show working directory and staging area status
+git add <file> – Stage changes to commit
+git commit -m "message" – Save changes to history
+git branch – List branches
+git branch <branch-name> – Create a new branch
+git checkout <branch-name> or git switch <branch-name> – Switch to a branch
+git merge <branch-name> – Merge another branch into current branch
+git reset – Undo changes or move HEAD
+git stash – Temporarily save unstaged/uncommitted changes
+git stash pop – Restore stashed changes
+git log – (Often used) view commit history
+git diff – Show changes between commits or working tree
+git pull – Fetch and merge remote changes
+git push – Upload commits to remote repo
+git merge --abort – (In conflict scenarios) cancel a merge
+git reset --hard (possibly mentioned) – Discard unstaged changes
